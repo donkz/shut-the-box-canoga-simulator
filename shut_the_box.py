@@ -236,8 +236,8 @@ def main():
     # You can customize these parameters
     num_tiles = 10  # Tiles numbered 1 to num_tiles
     max_penalties = 4  # Number of penalties before game over
-    n_games = 1  # Number of games to simulate
-    compare_mode = False  # Set to True to compare all strategies
+    n_games = 1000  # Number of games to simulate
+    compare_mode = True  # Set to True to compare all strategies
 
     if compare_mode:
         # Compare all strategies
